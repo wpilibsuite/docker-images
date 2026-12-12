@@ -108,7 +108,6 @@ jobs:
         type:
         - systemcore
         pyversion:
-        - py314
         - py315
         debian-version:
         - trixie
