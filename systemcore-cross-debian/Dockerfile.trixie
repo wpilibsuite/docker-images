@@ -3,6 +3,6 @@ ARG TYPE=base
 FROM wpilib/debian-${TYPE}:${VERSION}
 
 # Install toolchain
-RUN curl -SL https://github.com/wpilibsuite/opensdk/releases/download/v2027-5/arm64-systemcore-2027-x86_64-linux-gnu-Toolchain-14.3.0.tgz | sh -c 'mkdir -p /usr/local && cd /usr/local && tar xzf - --strip-components=2'
+RUN curl -SL https://github.com/wpilibsuite/opensdk/releases/download/v2027-6/arm64-systemcore-2027-x86_64-linux-gnu-Toolchain-14.3.0.tgz | sh -c 'mkdir -p /usr/local && cd /usr/local && tar xzf - --strip-components=2'
 
 WORKDIR /
